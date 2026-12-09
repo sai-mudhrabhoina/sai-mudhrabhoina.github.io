@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sai Raghava Mudhrabhoina · Power BI Portfolio</title>
-<meta name="description" content="Sai Raghava Mudhrabhoina, Power BI performance analyst and BI engineer in Toronto. Dashboards, experience and skills.">
+<meta name="description" content="Sai Raghava Mudhrabhoina, Senior Power BI Developer and BI Engineer in Toronto. Dashboards, experience and skills.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
@@ -26,8 +26,9 @@
 <header class="top">
   <div class="wrap">
     <h1>Sai Raghava Mudhrabhoina</h1>
-    <p class="role">Power BI Performance Analyst · BI Engineer · Data Modeler</p>
-    <p class="lead">I have spent 7+ years in business intelligence, including 5+ years on Power BI architecture and performance tuning. I build star-schema semantic models, write and tune DAX, and turn operational and financial metrics into dashboards that people can act on.</p>
+    <p class="role">Senior Power BI Developer | BI Engineer | Data Analyst</p>
+    <p class="role" style="margin-top:4px;font-weight:400;color:var(--muted)">Microsoft Fabric · DAX · SQL Server · Data Modeling</p>
+    <p class="lead">I'm a Data Analyst, BI Developer and SQL Developer turning raw data into clear, trusted insights that teams actually use. I have 7+ years in business intelligence and 5+ years on Power BI, building fast dashboards for 450+ users, tuning SQL and designing star-schema models with advanced DAX. I've worked across finance and payments, manufacturing, market research and legal analytics.</p>
     <ul class="stats" aria-label="At a glance">
       <li><b>7+</b><span>years in business intelligence</span></li>
       <li><b>5+</b><span>years of Power BI architecture</span></li>
@@ -36,7 +37,6 @@
     </ul>
     <ul class="ind" aria-label="Industries worked in">
       <li class="lab">Industries</li>
-      <li>Ready-mix concrete</li>
       <li>Payments</li>
       <li>Manufacturing</li>
       <li>Market research</li>
@@ -125,60 +125,97 @@
     <article class="job">
       <div><h3>Power BI Engineer</h3><p class="when">C60 · Canada<br>Sep 2023 – Present</p></div>
       <ul>
-        <li>Architected and deployed enterprise-grade embedded Power BI dashboards for operational, financial and executive leadership, standardizing self-service analytics for 450+ multi-national users.</li>
-        <li>Engineered a reusable star-schema semantic model ingesting 13M+ records across customer, product, plant and delivery domains, with sub-2-second visual render times.</li>
-        <li>Optimized import-mode datasets with Tabular Editor (calculation groups, display folders, perspectives), reducing model memory footprint by 40%.</li>
-        <li>Migrated monolithic .pbix solutions to Power BI Project (.pbip) format with Git in Visual Studio Code, and used Claude Code to review DAX and speed up troubleshooting across PBIP projects by 35%.</li>
-        <li>Implemented multi-plant reporting with plant-specific configurations, multi-currency conversion and Metric/Imperial toggles, secured with dynamic row-level and object-level security.</li>
+        <li>Designed a reusable star-schema model with 13M+ records, where visuals load in under 2 seconds</li>
+        <li>Wrote advanced DAX for gross margin, yield, freight and customer SLA scorecards</li>
+        <li>Reduced model memory by 40% using Tabular Editor (calculation groups, perspectives, metadata)</li>
+        <li>Migrated .pbix files to Power BI Projects (.pbip) with Git in VS Code for version control and peer reviews</li>
+        <li>Used Claude Code to review DAX, generate tests and speed up troubleshooting by 35%</li>
+        <li>Set up Dev → Test → UAT → Prod deployment pipelines for smooth releases</li>
+        <li>Applied dynamic row-level and object-level security to protect plant and operational data</li>
+        <li>Built multi-plant reporting with multi-currency conversion, dynamic freight costs and Metric/Imperial toggles</li>
+        <li>Fixed Premium/Fabric capacity issues, including memory pressure, refresh spikes and query timeouts</li>
+        <li>Tuned SQL Server 2022 with indexes, indexed views and stored procedures, making ETL 30% faster</li>
+        <li>Added automated data checks that cut data-issue tickets by 50%</li>
+        <li>Worked with data engineers, designers and front-end developers to embed reports into web apps using REST APIs</li>
       </ul>
     </article>
 
     <article class="job">
       <div><h3>MS BI, Power BI and ETL Developer</h3><p class="when">Moneris · Toronto, ON<br>Nov 2022 – Aug 2023</p></div>
       <ul>
-        <li>Delivered executive dashboards tracking transaction volumes, interchange fee structures and P&amp;L reporting across multi-currency settlement channels.</li>
-        <li>Developed 25+ SSIS packages to stage 5M+ daily transaction logs into staging and data marts.</li>
-        <li>Built modular Power Query (M) pipelines that automated daily reconciliation, saving 12 manual hours weekly.</li>
-        <li>Profiled and tuned long-running queries with SQL Server Profiler and execution plans, cutting execution times by 45%.</li>
+        <li>Built Power Query (M) pipelines that automated daily reconciliation, saving 12 hours of manual work each week</li>
+        <li>Developed 25+ SSIS packages to load 5M+ daily transactions into staging tables and data marts</li>
+        <li>Wrote advanced T-SQL (CTEs, window functions, stored procedures) to populate data marts</li>
+        <li>Made slow queries 45% faster using execution plans and index tuning</li>
+        <li>Created DAX time-intelligence measures (MoM, YoY, YTD) so finance leaders could spot margin changes quickly</li>
+        <li>Designed reports with bookmarks, tooltips and drill-throughs following IBCS guidelines</li>
+        <li>Published to Power BI Service with incremental refresh, on-premises gateways and app workspaces</li>
+        <li>Fixed critical sync failures between on-premises SQL and cloud reporting systems</li>
+        <li>Led UAT with financial controllers, matching reports to the general ledger with zero variance</li>
+        <li>Wrote data dictionaries, source-to-target mappings and lineage documentation for audit compliance</li>
+        <li>Set up workspace access and automated email subscriptions to deliver daily KPIs to senior leadership</li>
       </ul>
     </article>
 
     <article class="job">
       <div><h3>MSBI and Power BI Developer</h3><p class="when">Alten Proex · Toronto, ON<br>Nov 2021 – Oct 2022</p></div>
       <ul>
-        <li>Built desktop and mobile Power BI reporting for 8 distributed manufacturing and operational facilities across North America.</li>
-        <li>Enforced query folding back to Azure SQL in Power Query, cutting dataset refresh durations by 50%.</li>
-        <li>Implemented DirectQuery and composite models for near-real-time equipment health monitoring.</li>
-        <li>Replaced legacy Excel tracking sheets with self-service dashboards, eliminating 15+ hours of manual data entry per week, with 90%+ user adoption in the first quarter.</li>
+        <li>Replaced Excel tracking sheets with automated dashboards, saving plant teams 15+ hours of manual entry each week</li>
+        <li>Made dataset refreshes 50% faster by optimizing Power Query so queries fold back to Azure SQL</li>
+        <li>Sped up historical data retrieval by 35% using table partitioning and columnstore indexes</li>
+        <li>Reached 90%+ user adoption in the first quarter through SOPs, data dictionaries and onboarding guides</li>
+        <li>Connected data from ServiceNow APIs, Azure SQL, Azure Data Lake Gen2 and REST endpoints</li>
+        <li>Wrote DAX for asset utilization, downtime trends and 36-month rolling forecasts</li>
+        <li>Built DirectQuery and composite models for near-real-time equipment monitoring</li>
+        <li>Created drill-down visuals that let plant managers trace issues from division level down to individual machines</li>
+        <li>Managed the Power BI tenant, including Azure AD security groups, workspace roles and gateway clusters</li>
+        <li>Standardized report themes across business units for consistent branding</li>
+        <li>Tracked bugs and features in Jira and fixed calculation and filter issues during sprints</li>
       </ul>
     </article>
 
     <article class="job">
       <div><h3>MSBI and Power BI Developer</h3><p class="when">Nielsen Holdings · Toronto, ON<br>Dec 2020 – Oct 2021</p></div>
       <ul>
-        <li>Created, published and maintained 20+ enterprise Power BI dashboards analyzing retail consumer trends, market share and competitive benchmarks.</li>
-        <li>Architected SSIS packages using CDC and incremental loading to integrate SAP BW, flat files, Excel workbooks and SQL Server.</li>
-        <li>Engineered star and snowflake schemas with surrogate keys, slowly changing dimensions (Type 1 and 2) and aggregated fact tables.</li>
-        <li>Refactored slow SQL queries, views and stored procedures, improving batch job speeds by 40%.</li>
+        <li>Made batch jobs 40% faster by tuning SQL queries, views and stored procedures</li>
+        <li>Gathered requirements and recommended Power BI or SSRS for each report based on data volume, pagination and latency needs</li>
+        <li>Built SSIS packages with CDC and incremental loads to bring in data from SAP BW, Excel, flat files and SQL Server</li>
+        <li>Designed star and snowflake schemas with surrogate keys, SCD Type 1 &amp; 2 and aggregated fact tables</li>
+        <li>Created SSRS paginated reports with cascading parameters, drill-downs and conditional formatting for print</li>
+        <li>Used DAX Studio to find slow visuals and rewrite heavy measures</li>
+        <li>Set up a two-node gateway cluster with failover so scheduled refreshes kept running</li>
+        <li>Automated email subscriptions, PDF exports and alerts when market indicators crossed thresholds</li>
+        <li>Ran SIT and UAT, tracked defects and got sign-off from business analysts</li>
+        <li>Scheduled integrity checks and reindexing to keep databases healthy</li>
+        <li>Delivered secure, automated data exports to external client teams</li>
       </ul>
     </article>
 
     <article class="job">
       <div><h3>Power BI Developer</h3><p class="when">Logan Consulting · Toronto, ON<br>Jan 2020 – Dec 2020</p></div>
       <ul>
-        <li>Developed self-service dashboards for corporate legal and consulting departments, monitoring attorney billing hours, billable realization rates and case milestones.</li>
-        <li>Converted 30+ static Excel reports into interactive Power BI reports with cross-filtering, slicers and bookmarks.</li>
-        <li>Built SSRS paginated reports (invoices, billing ledgers, audit statements) with cascading parameters and PDF/Word export.</li>
-        <li>Tuned T-SQL stored procedures through execution plan analysis and indexing, reducing data load latency by 35%.</li>
+        <li>Converted 30+ static Excel reports into interactive Power BI dashboards with slicers, cross-filtering and bookmarks</li>
+        <li>Reduced data load time by 35% by tuning T-SQL stored procedures using execution plans and index changes</li>
+        <li>Reconciled legal data with the old accounting systems until the figures matched 100%</li>
+        <li>Moved Excel Power Pivot models into Power BI Desktop as data volumes grew</li>
+        <li>Cleaned and reshaped billing sheets and client logs in Power Query</li>
+        <li>Wrote DAX for attorney utilization and rankings (RANKX, USERELATIONSHIP, ALLSELECTED)</li>
+        <li>Built SSRS paginated reports (invoices, billing ledgers, audit statements) with PDF and Word export</li>
+        <li>Managed the SSRS server, including snapshots, data-driven subscriptions and timeouts</li>
+        <li>Set up on-premises gateways with secure connections to internal case-management databases</li>
+        <li>Managed workspace access with Contributor and Viewer roles</li>
+        <li>Trained non-technical legal partners and wrote user guides to drive adoption</li>
       </ul>
     </article>
 
     <article class="job">
       <div><h3>SQL Server Developer</h3><p class="when">Capgemini · India<br>Aug 2017 – Dec 2019</p></div>
       <ul>
-        <li>Engineered T-SQL queries, stored procedures and PIVOT/UNPIVOT transformations for sales, credit and rebate pipelines.</li>
-        <li>Built and scheduled SSIS packages integrating text, XML, Excel and flat files into SQL Server.</li>
-        <li>Designed SSRS matrix reports, sub-reports and parameter-driven dashboards for finance and sales operations.</li>
+        <li>Wrote complex T-SQL (stored procedures, functions, CTEs, PIVOT/UNPIVOT) for sales, credit and rebate data</li>
+        <li>Built and scheduled SSIS packages to load text, XML, Excel and flat files into SQL Server</li>
+        <li>Designed SSRS reports and parameter-driven dashboards for finance and sales operations</li>
+        <li>Resolved gaps between source data and reports, keeping audit compliance at 100%</li>
+        <li>Wrote technical specs and data lineage documents for reporting and ETL projects</li>
       </ul>
     </article>
   </section>
